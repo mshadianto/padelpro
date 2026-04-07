@@ -186,52 +186,50 @@ function getPointDisplay(state, teamNum) {
 const DRILLS = [
   { id: 1, cat: "Serve", name: "Flat Power Serve", level: "Intermediate", duration: 15, reps: "20 serves", desc: "Latih servis flat dengan power maksimal. Fokus pada toss konsisten dan contact point tertinggi.", steps: ["Berdiri di baseline, kaki selebar bahu", "Toss bola sedikit ke depan & ke kanan", "Swing racket dari belakang kepala", "Contact di titik tertinggi, snap pergelangan", "Follow through ke arah target"], tips: "Fokus placement dulu, power akan datang.", muscles: ["Bahu", "Core", "Pergelangan"], icon: "🎯",
     videos: [
-      { title: "Padel Serve Masterclass", channel: "The Padel School", ytId: "Fhkp5ZUFI5A", coach: "Sandy Farquharson", desc: "Teknik serve lengkap dari British National Coach" },
-      { title: "5 Tips for a Better Serve", channel: "Padel Academy 305", ytId: "8pWVKVPLnCw", coach: "Julian Wortelboer", desc: "Tips serve untuk semua level" },
+      { title: "13 Tips To Serve Like A PRO", channel: "Otro Nivel Padel", ytId: "XX6-EvTjgeA", coach: "Sven Boele", desc: "13 tips profesional untuk meningkatkan serve padel" },
+      { title: "Easy Serve Improvement: Beginner to Advanced", channel: "Otro Nivel Padel", ytId: "fjP9oVeJyr0", coach: "Sven Boele", desc: "Progres serve dari pemula sampai advanced" },
     ]
   },
   { id: 2, cat: "Volley", name: "Reflex Volley", level: "Beginner", duration: 10, reps: "3 set x 2 min", desc: "Tingkatkan reflex volley di net. Melatih reaksi cepat dan soft hands.", steps: ["Berdiri 2m dari net", "Partner feed bergantian FH/BH", "Block volley continental grip", "Racket di depan badan", "Tingkatkan kecepatan bertahap"], tips: "Volley padel = block & redirect, bukan power.", muscles: ["Forearm", "Bahu", "Kaki"], icon: "⚡",
     videos: [
-      { title: "Volley Technique Explained", channel: "The Padel School", ytId: "qK8Q1t7ppHQ", coach: "Sandy Farquharson", desc: "Cara volley yang benar di padel" },
-      { title: "Volley Drills for Beginners", channel: "Hello Padel Academy", ytId: "fPw99nVS4QM", coach: "Mauri Andrini", desc: "Drill volley mudah untuk pemula" },
+      { title: "16 Pro Tips for Faster Volleys", channel: "Otro Nivel Padel", ytId: "l4W5cJnRmE4", coach: "Sven Boele", desc: "16 tips pro untuk volley lebih cepat dan efektif" },
+      { title: "Transform Volleys Into Winning Shots", channel: "Otro Nivel Padel", ytId: "wijVMdVXYHQ", coach: "Sven Boele", desc: "Ubah volley menjadi pukulan pemenang" },
     ]
   },
   { id: 3, cat: "Bandeja", name: "Bandeja Master", level: "Advanced", duration: 20, reps: "30 shots", desc: "Kuasai shot signature padel — bandeja. Slice overhead untuk kontrol rally dari net.", steps: ["Posisi sideways, racket di atas kepala", "Slice dengan open face racket", "Contact di depan badan", "Arahkan ke sudut, spin ke dinding", "Recovery cepat ke net"], tips: "Bandeja bukan smash! Tujuannya kontrol.", muscles: ["Bahu", "Core", "Rotator Cuff"], icon: "🌀",
     videos: [
-      { title: "The Perfect Bandeja", channel: "The Padel School", ytId: "OaB9tLpGNj4", coach: "Sandy Farquharson", desc: "Teknik bandeja step-by-step dari pro coach" },
-      { title: "Bandeja vs Vibora Explained", channel: "Decent Padel", ytId: "j8kU_R7MbUo", coach: "Decent Padel", desc: "Kapan pakai bandeja vs vibora" },
-      { title: "Bandeja Drills with Pro", channel: "Padel Tonic", ytId: "b6KWK8SxuuQ", coach: "Rubén Cuevas", desc: "Latihan bandeja bersama pemain profesional" },
+      { title: "How to Hit a Better Bandeja", channel: "The Padel School", ytId: "GCwsNlN6w2I", coach: "Sandy Farquharson", desc: "Tips teknik bandeja dari pro coach" },
+      { title: "How To Play The Bandeja", channel: "Otro Nivel Padel", ytId: "vO15nIj78CU", coach: "Sven Boele", desc: "Panduan teknik bandeja step-by-step" },
     ]
   },
   { id: 4, cat: "Defense", name: "Lob Recovery", level: "Beginner", duration: 12, reps: "15 lobs/side", desc: "Latih defensive lob saat tertekan. Beli waktu untuk reposition.", steps: ["Partner smash dari net", "Open face, push bola tinggi & deep", "Target di belakang service line", "Recovery ke posisi tengah", "Siap rally berikutnya"], tips: "Lebih baik terlalu tinggi daripada rendah.", muscles: ["Kaki", "Core", "Bahu"], icon: "🛡️",
     videos: [
-      { title: "How to Hit the Perfect Lob", channel: "The Padel School", ytId: "L3Kli7hJbJY", coach: "Sandy Farquharson", desc: "Teknik lob defensif yang efektif" },
-      { title: "Defending in Padel", channel: "Padel Academy 305", ytId: "PVxbB_UbwHk", coach: "Julian Wortelboer", desc: "Strategi bertahan dan recovery" },
+      { title: "How To Play A Good Padel Lob", channel: "Otro Nivel Padel", ytId: "np9eHSuYcDE", coach: "German Schafer", desc: "Teknik lob yang efektif dari pro player" },
+      { title: "How To Play The Offensive Lob", channel: "Otro Nivel Padel", ytId: "F6wrHEEu_BM", coach: "Sven Boele", desc: "Lob ofensif sebagai senjata taktis" },
     ]
   },
   { id: 5, cat: "Wall Play", name: "Glass Wall Returns", level: "Intermediate", duration: 15, reps: "25 returns", desc: "Master membaca bola dari dinding kaca — skill kunci padel.", steps: ["Partner feed ke dinding belakang", "Baca trajectory bola", "Tunggu bounce dari dinding", "Hit di comfortable height", "Aim cross-court"], tips: "Kesabaran! Tunggu bola datang ke kamu.", muscles: ["Kaki", "Core", "Mata"], icon: "🧱",
     videos: [
-      { title: "Back Wall Basics", channel: "The Padel School", ytId: "CKwcTMFGZ-g", coach: "Sandy Farquharson", desc: "Dasar bermain dari dinding belakang" },
-      { title: "Reading the Glass Wall", channel: "Hello Padel Academy", ytId: "Xp8kkv3RZhg", coach: "Mauri Andrini", desc: "Cara membaca pantulan bola dari kaca" },
+      { title: "Return Of The Side Glass", channel: "Otro Nivel Padel", ytId: "C7xN-PqatLM", coach: "Sven Boele", desc: "Cara return bola dari dinding samping" },
+      { title: "When & How To Use Your Own Wall", channel: "Otro Nivel Padel", ytId: "kLF4eB5qnfs", coach: "Sven Boele", desc: "Panduan menggunakan dinding belakang sendiri" },
     ]
   },
   { id: 6, cat: "Smash", name: "Vibora Spin", level: "Advanced", duration: 18, reps: "20 smashes", desc: "Vibora — smash side spin. Bola melompat tak terduga dari dinding.", steps: ["Posisi sideways", "Racket: luar ke dalam (sidespin)", "Contact di samping bola", "Snap pergelangan extra spin", "Arahkan ke badan/sudut lawan"], tips: "Mix dengan bandeja untuk keep lawan guessing.", muscles: ["Bahu", "Pergelangan", "Core"], icon: "🔥",
     videos: [
-      { title: "How to Hit the Vibora", channel: "The Padel School", ytId: "8n_bTWzFm9M", coach: "Sandy Farquharson", desc: "Panduan lengkap vibora dari pro" },
-      { title: "Vibora Masterclass", channel: "NOX Padel", ytId: "v2g10HhSWRk", coach: "Agustín Tapia", desc: "Belajar vibora dari pemain #1 dunia" },
-      { title: "Smash or Vibora?", channel: "Decent Padel", ytId: "wKt1nfRYYaI", coach: "Decent Padel", desc: "Kapan smash vs vibora? Tactical guide" },
+      { title: "Top 6 Vibora Tips", channel: "Otro Nivel Padel", ytId: "I7iqcj-FnUU", coach: "Sven Boele", desc: "6 tips vibora esensial untuk non-tennis player" },
+      { title: "The Best Video to Understand the Vibora", channel: "Dani Hoyo Padel Coach", ytId: "YH1xA67lCqg", coach: "Dani Hoyo", desc: "Penjelasan mendalam teknik vibora dan strategi" },
     ]
   },
   { id: 7, cat: "Footwork", name: "Split Step & Movement", level: "Beginner", duration: 10, reps: "5 min continuous", desc: "Footwork dasar: split step, lateral movement, dan recovery.", steps: ["Split step sebelum lawan pukul", "Lateral shuffle ke bola", "Adjust dengan langkah kecil", "Hit dalam balanced stance", "Recovery ke posisi awal"], tips: "Kaki yang baik = 80% padel yang baik.", muscles: ["Kaki", "Glutes", "Core"], icon: "👣",
     videos: [
-      { title: "Footwork Fundamentals", channel: "The Padel School", ytId: "X4_VxDgQfEM", coach: "Sandy Farquharson", desc: "Dasar footwork untuk semua level" },
-      { title: "Movement Drills", channel: "Padel Academy 305", ytId: "gkQBd5NjE9o", coach: "Julian Wortelboer", desc: "Drill pergerakan di lapangan padel" },
+      { title: "6 Bandeja Footwork Drills", channel: "Otro Nivel Padel", ytId: "c3FKfjUNOgI", coach: "Sven Boele", desc: "6 drill footwork untuk pergerakan di court" },
+      { title: "7 Technical Basics Everyone Gets Wrong", channel: "Otro Nivel Padel", ytId: "6cB3V3fc2-0", coach: "Sven Boele", desc: "7 dasar teknik & footwork yang sering salah" },
     ]
   },
   { id: 8, cat: "Tactics", name: "Net Domination", level: "Intermediate", duration: 20, reps: "Match play", desc: "Kuasai net position — kunci memenangkan rally di padel.", steps: ["Serve & approach ke net", "Posisi 2m dari net, cover tengah", "Volley ke kaki lawan atau sudut", "Jika di-lob, bandeja/vibora", "Maintain net position"], tips: "Tim di net menang 70% rally. Jangan mundur kecuali terpaksa!", muscles: ["Kaki", "Core", "Mental"], icon: "🧠",
     videos: [
-      { title: "How to Win at the Net", channel: "The Padel School", ytId: "IhKDbLrcDrM", coach: "Sandy Farquharson", desc: "Strategi menguasai net position" },
-      { title: "Tactical Positioning", channel: "Padel Academy 305", ytId: "TBwVEBJh_aI", coach: "Julian Wortelboer", desc: "Taktik posisi di padel doubles" },
+      { title: "Padel Tactics: Basic Court Position", channel: "The Padel School", ytId: "17DC_atNmkQ", coach: "Sandy Farquharson", desc: "Taktik posisi dasar termasuk net position" },
+      { title: "When To Step In Or Volley From Defence", channel: "Otro Nivel Padel", ytId: "bqvk0kRVZw0", coach: "German Schafer", desc: "Kapan maju ke net vs bertahan" },
     ]
   },
 ];
