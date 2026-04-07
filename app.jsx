@@ -1,4 +1,4 @@
-const { useState, useEffect, useRef } = React;
+const { useState, useEffect, useRef, useCallback } = React;
 
 const COLORS = {
   bg: "#0a0e17",
@@ -35,22 +35,20 @@ function usePersistedState(key, defaultValue) {
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
-    (async () => {
-      try {
-        const result = await window.storage.get(key);
-        if (result && result.value) {
-          setValue(JSON.parse(result.value));
-        }
-      } catch (e) { /* key doesn't exist yet */ }
-      setLoaded(true);
-    })();
+    try {
+      const stored = localStorage.getItem(key);
+      if (stored !== null) {
+        setValue(JSON.parse(stored));
+      }
+    } catch (e) { /* key doesn't exist yet */ }
+    setLoaded(true);
   }, [key]);
 
-  const setPersisted = useCallback(async (newVal) => {
+  const setPersisted = useCallback((newVal) => {
     const resolved = typeof newVal === "function" ? newVal(value) : newVal;
     setValue(resolved);
     try {
-      await window.storage.set(key, JSON.stringify(resolved));
+      localStorage.setItem(key, JSON.stringify(resolved));
     } catch (e) { console.error("Storage error:", e); }
   }, [key, value]);
 
